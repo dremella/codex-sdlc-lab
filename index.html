@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Tip Calculator</h1>
+    <form id="calculator">
+      <label for="bill">Bill amount (USD)</label>
+      <input id="bill" name="bill" inputmode="decimal" placeholder="50.00">
+
+      <label for="percentage">Tip percentage</label>
+      <input id="percentage" name="percentage" inputmode="decimal" placeholder="20">
+
+      <button type="submit">Calculate</button>
+    </form>
+    <p id="error" role="alert"></p>
+    <div aria-live="polite" aria-atomic="true">
+      <dl id="results" hidden>
+        <div><dt>Tip</dt><dd id="tip"></dd></div>
+        <div><dt>Total</dt><dd id="total"></dd></div>
+      </dl>
+    </div>
+  </main>
+</body>
+</html>
